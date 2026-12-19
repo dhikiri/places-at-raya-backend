@@ -1,7 +1,6 @@
 # Code Review & QA Evidence Report: Places at Raya Backend
 
-**Target Repository:** `/data/home/projects/job-4-senior-backend-engineer-places-at-ra`  
-**Reviewer:** Code Reviewer Specialist (Agency Engineering Division)  
+**Target Repository:** `places-at-raya-backend`  
 **Date:** December 17, 2026  
 
 ---
